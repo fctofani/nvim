@@ -41,9 +41,21 @@ return {
         on_attach = on_attach,
     })
 
+    vim.lsp.config("marksman", {
+        capabilities = capabilities,
+        on_attach = on_attach,
+    })
+
+    vim.lsp.config("lemminx", {
+        capabilities = capabilities,
+        on_attach = on_attach,
+    })
+
     vim.lsp.enable("clangd")
     vim.lsp.enable("lua_ls")
     vim.lsp.enable("bashls")
+    vim.lsp.enable("marksman")
+    vim.lsp.enable("lemminx")
   end,
 }
 

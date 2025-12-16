@@ -22,3 +22,10 @@ keymap("n", "<leader>Y", '"+Y')
 
 -- clear search highlight
 keymap("n", "<leader>h", ":nohlsearch<CR>")
+
+-- vim diagnostics
+keymap("n", "<leader>d", vim.diagnostic.open_float)
+
+-- markdown preview
+keymap("n", "<leader>mp", ":MarkdownPreview<CR>")
+

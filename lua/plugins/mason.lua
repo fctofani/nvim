@@ -9,7 +9,9 @@ return {
       ensure_installed = {
         "clangd",
         "lua_ls",
-        "bashls"
+        "bashls",
+        "marksman",
+        "lemminx",
       },
       automatic_installation = true,
     })
